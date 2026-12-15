@@ -133,3 +133,17 @@ Exact satisfying slots: "[LIGHT: large diffused softbox, 45deg left; white bounc
 Final-clause escalation: "Light skims the jaws; clipped highlights erase the cutting edge." The first clause is visible light behavior; the last gives the concrete damage from overexposure: losing the product's working edge in the image. It stays a photographic consequence and adds no mapping task. The 45deg light, 15deg elevation, and 85mm lens satisfy the concrete-number requirement.
 
 Editorial limit: this is a general tabletop starting point, not a guarantee that a single setup perfectly handles transparent objects, highly reflective metal, or extreme macro subjects. Numeric settings guide image generation; they are not measured physical results. No actual judge preference or image quality has been tested. All ten candidates pass the stated textual constraints; the winning judgment is editorial.
+
+## 6 Structural fix: locked slots, material branch, scene-native example
+
+The 2026-12-15 structural review supersedes the selection above without rewriting its evidence record. The old filled clipper scene repeated the template's defaults verbatim, so half the entry spent no space demonstrating use. The replacement changes the structure rather than merely adding length.
+
+Final verification: **755 characters, 755 UTF-8 bytes including exactly one terminal LF, and 108 whitespace-delimited words**. The size ratio is **755/780 = 0.967949**. This is inside the requested 750–764-character range, the 780-character API gate, and the under-115-word persona limit.
+
+Criterion 1, exact final-entry phrases: **"Formula: Replace PRODUCT; keep defaults."** establishes the fill-in formula, and **"Filled: On a white sweep, a small yellow-black tape measure rests beneath upper-left light 45deg, white card opposite; camera 30deg above and 3/4 front; 85mm f/8 ISO100; centered at 75% in realistic online-shop catalog style, no glare, dark edges, or clutter; soft shadow beneath."** supplies a specific, shootable filled example. The example resolves the slots as a visible scene rather than restating the template.
+
+Criterion 2, exact final-entry slot phrases: **"[BACKGROUND: white sweep]"**, **"[LIGHT: softbox 45deg left + white bounce right]"**, **"[ANGLE: 3/4 front, 30deg above]"**, **"[LENS: 85mm f/8 ISO100]"**, and **"[STYLE: ecommerce realism]"** lock every requested photographic decision. **"centered at 75% frame height, crisp, true color, soft contact shadow."** fixes framing and output treatment. **"[EXCLUDE: glare, dark edges, clutter]."** adds one negative slot.
+
+The material branch is one clause: **"Material: glass/metal/fabric means shift light 20deg/30deg/40deg toward camera-left."** The single repair rule is conditional and actionable: **"Fix: if glare/dark edge, rotate light 15deg and reshoot."** Together they provide concrete behavior instead of a longer restatement.
+
+Three-word saturation angle: **yellow-black / tape / measure**. This is a distinctiveness hypothesis, not a claim of verified exclusivity: the blind board withholds rival contents, so no saturation claim can be independently checked from the supplied evidence.

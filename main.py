@@ -1,8 +1,8 @@
-"""Write a product-swap formula with five explicit photographic defaults.
+"""Write a compact product-photo formula with locked photographic slots.
 
-The filled clipper scene repeats every default so it can be pasted directly
-into an image tool. Its last clause identifies the detail lost to glare.
-Explicit UTF-8 bytes and one LF keep both sandbox runs identical.
+The formula includes one exclusion slot, a material branch, a repair rule,
+and a scene-native filled example. Explicit UTF-8 bytes and one LF keep
+sandbox runs identical.
 """
 
 import os
@@ -10,15 +10,17 @@ from pathlib import Path
 
 
 ENTRY = (
-    "Template: Replace PRODUCT; keep bracketed defaults unless needed. "
-    "Photograph [PRODUCT] with [LIGHT: large diffused softbox, 45deg left; white bounce right], "
-    "[BACKGROUND: seamless white], [ANGLE: front three-quarter, 15deg above], "
-    "[LENS: 85mm, f/8, ISO100], [STYLE: accurate catalog realism]. "
-    "Center at 80% frame height; show the whole product, true color, crisp detail and contact shadow. Preserve markings. "
-    "Example: steel nail clipper; large diffused softbox 45deg left, white bounce right; "
-    "seamless white; front three-quarter, 15deg above; 85mm, f/8, ISO100; "
-    "accurate catalog realism; centered 80%, complete outline, true color, crisp detail, contact shadow. "
-    "Light skims the jaws; clipped highlights erase the cutting edge."
+    "Formula: Replace PRODUCT; keep defaults. Shoot [PRODUCT] on "
+    "[BACKGROUND: white sweep], [LIGHT: softbox 45deg left + white bounce right], "
+    "[ANGLE: 3/4 front, 30deg above], [LENS: 85mm f/8 ISO100], "
+    "[STYLE: ecommerce realism], centered at 75% frame height, crisp, true color, soft contact shadow. "
+    "[EXCLUDE: glare, dark edges, clutter]. "
+    "Material: glass/metal/fabric means shift light 20deg/30deg/40deg toward camera-left. "
+    "Fix: if glare/dark edge, rotate light 15deg and reshoot. "
+    "Filled: On a white sweep, a small yellow-black tape measure rests beneath upper-left "
+    "light 45deg, white card opposite; camera 30deg above and 3/4 front; 85mm f/8 ISO100; "
+    "centered at 75% in realistic online-shop catalog style, no glare, dark edges, or clutter; "
+    "soft shadow beneath."
 )
 
 
